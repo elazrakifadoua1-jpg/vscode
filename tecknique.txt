@@ -1,0 +1,4 @@
+Une fiche technique est un document synthétique qui résume les caractéristiques précises, les performances et les conditions d'utilisation d'un produit, d'un véhicule, d'un matériau ou d'une recette.
+Son contenu varie selon le domaine recherché :
+• Automobile : Détaille la motorisation, la puissance (chevaux fiscaux et réels), la consommation, les dimensions, le volume du coffre et les équipements de série.
+• Bâtiment et industrie : Précise la composition des matériaux, les dimensions, la résistance thermique ou mécanique, les normes (comme les normes marocaines IMANOR ou ISO) et les consignes de pose.
