@@ -1,0 +1,10 @@
+
+interet
+
+
+Le mot intérêt possède plusieurs sens selon le contexte dans lequel vous l'employez :
+• Dans la conversation actuelle (VS Code et informatique) : Il désigne les avantages d'utiliser Visual Studio Code — comme sa gratuité, sa légèreté, son terminal intégré et son catalogue d'extensions pour programmer facilement (en Python, web, etc.).
+• En finance et économie : C'est la somme d'argent payée pour emprunter un capital ou gagnée en plaçant son épargne (calculée selon un taux d'intérêt).
+• En psychologie et vie courante : C'est la curiosité ou l'attention que l'on porte à un sujet, une activité ou une personne.
+• En droit et gestion : Il représente l'avantage, le bénéfice moral ou matériel qu'une personne retire d'une action ou d'une décision.
+Pou
