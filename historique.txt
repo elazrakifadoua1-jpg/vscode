@@ -1,0 +1,8 @@
+• Origines (2011) : l'équipe d'Erich Gamma développe l'éditeur Monaco, pensé pour tourner dans le navigateur.
+• Annonce (29 avril 2015) : Microsoft dévoile VS Code à la conférence Build 2015 avec une première préversion.
+• Open source et extensions (novembre 2015) : publication du code sous licence MIT sur GitHub et ouverture au système d'extensions.
+• Sortie de bêta (14 avril 2016) : passage en version stable/publique.
+
+Ce qui a fait son succès
+
+• Architecture hybride : base web (Monaco) adaptée au bureau via des technologies comme Electron, avec isolation des extensions dans des proc
